@@ -15,7 +15,7 @@ M0bileDev = developer {
         async = [Coroutines, RxJava]
         testing = [JUnit, MockK, Espresso]
         tools = [Gradle, Git, Firebase, GitLab]
-        data = [SQL, REST API]
+        data = [SQL, REST API, WebSocket]
     }
     currentlyLearning {
         focus = [Compose Multiplatform, KMP, SwiftUI]
