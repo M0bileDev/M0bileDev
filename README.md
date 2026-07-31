@@ -19,7 +19,7 @@ M0bileDev = developer {
     }
     currentlyLearning {
         focus = [Compose Multiplatform, KMP, SwiftUI]
-        projects = ["Aurora"]
+        projects = ["Aurora", "ChirpBackend"]
     }
 }
 ```
